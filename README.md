@@ -2,11 +2,12 @@
 
 ### The Meenakshi School Website
 1. [The Meenakshi School (TMS) Website](https://drunarayan.github.io/tms/)
+***updated Dec 13, 2026***
 
 ### The Meenakshi School Jupyter Notebooks
 1. [Calculus 1a Speed & Distance Functions](/notebooks/calc1_speed_dist/readme.md)
 1. [Calculus 1b Slopes Secants and Tangents](/notebooks/calc1_speed_dist/readme.md)
-1. [Newton's Laws](/notebooks/newtons_laws/readme.md)
+1. [Vectors and Newton's Laws](/notebooks/newtons_laws/readme.md)
 1. [Series & Progressions Notebook](/notebooks/series_progressions/readme.md)
 1. [Numbers & Infinities Notebook](/notebooks/num_infi/readme.md)
 1. [Dia of Moon Notebook](/notebooks/dia_of_moon/readme.md)
